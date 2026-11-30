@@ -49,6 +49,7 @@ just for test!
 | [0115-distinct-subsequences](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0115-distinct-subsequences/) | Hard |
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0551-student-attendance-record-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0551-student-attendance-record-i/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
