@@ -60,6 +60,7 @@ just for test!
 | [0198-house-robber](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0552-student-attendance-record-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0552-student-attendance-record-ii/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
