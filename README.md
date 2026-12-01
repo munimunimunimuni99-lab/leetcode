@@ -13,6 +13,7 @@ just for test!
 | [0051-n-queens](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0051-n-queens/) | Hard |
 | [0054-spiral-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0066-plus-one](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0078-subsets/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
@@ -200,6 +201,7 @@ just for test!
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0231-power-of-two](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0231-power-of-two/) | Easy |
