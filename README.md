@@ -219,6 +219,7 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0051-n-queens/) | Hard |
+| [0077-combinations](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0077-combinations/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
