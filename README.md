@@ -18,6 +18,7 @@ just for test!
 | [0078-subsets](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0078-subsets/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0120-triangle](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0120-triangle/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0136-single-number](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0136-single-number/) | Easy |
 | [0198-house-robber](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0322-coin-change/) | Medium |
@@ -72,6 +73,7 @@ just for test!
 | [0096-unique-binary-search-trees](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0115-distinct-subsequences](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0115-distinct-subsequences/) | Hard |
 | [0120-triangle](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0120-triangle/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0198-house-robber](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
