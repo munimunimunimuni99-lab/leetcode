@@ -8,6 +8,7 @@ just for test!
 | ------- | ------- |
 | [0001-two-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0014-longest-common-prefix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0046-permutations](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0049-group-anagrams/) | Medium |
@@ -70,6 +71,7 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0010-regular-expression-matching](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0010-regular-expression-matching/) | Hard |
+| [0014-longest-common-prefix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0049-group-anagrams](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0115-distinct-subsequences](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0115-distinct-subsequences/) | Hard |
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
@@ -329,4 +331,8 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
