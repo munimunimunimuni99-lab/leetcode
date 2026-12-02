@@ -29,6 +29,7 @@ just for test!
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0506-relative-ranks/) | Easy |
 | [0733-flood-fill](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0733-flood-fill/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -45,6 +46,7 @@ just for test!
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -235,6 +237,7 @@ just for test!
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0231-power-of-two](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0342-power-of-four/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -319,4 +322,8 @@ just for test!
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 <!---LeetCode Topics End-->
