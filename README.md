@@ -32,6 +32,7 @@ just for test!
 | [1091-shortest-path-in-binary-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -215,6 +216,7 @@ just for test!
 | [0200-number-of-islands](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -224,6 +226,7 @@ just for test!
 | [0098-validate-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
