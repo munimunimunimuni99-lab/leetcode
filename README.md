@@ -77,6 +77,7 @@ just for test!
 | [0115-distinct-subsequences](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0115-distinct-subsequences/) | Hard |
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0551-student-attendance-record-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0551-student-attendance-record-i/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2288-apply-discount-to-prices/) | Medium |
 ## Dynamic Programming
@@ -247,6 +248,7 @@ just for test!
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0231-power-of-two](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0342-power-of-four/) | Easy |
+| [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Bit Manipulation
@@ -317,6 +319,7 @@ just for test!
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
