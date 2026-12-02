@@ -31,6 +31,7 @@ just for test!
 | [0416-partition-equal-subset-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0506-relative-ranks/) | Easy |
+| [0682-baseball-game](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0733-flood-fill](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -204,6 +205,7 @@ just for test!
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0232-implement-queue-using-stacks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [0682-baseball-game](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0682-baseball-game/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,6 +322,7 @@ just for test!
 | [0054-spiral-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
+| [0682-baseball-game](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0682-baseball-game/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
