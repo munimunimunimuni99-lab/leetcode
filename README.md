@@ -88,6 +88,7 @@ just for test!
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0015-3sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0018-4sum/) | Medium |
@@ -101,6 +102,7 @@ just for test!
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0010-regular-expression-matching/) | Hard |
 | [0012-integer-to-roman](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0013-roman-to-integer/) | Easy |
@@ -119,6 +121,7 @@ just for test!
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0010-regular-expression-matching/) | Hard |
 | [0042-trapping-rain-water](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0045-jump-game-ii/) | Medium |
@@ -448,4 +451,8 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
