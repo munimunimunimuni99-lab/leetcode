@@ -10,6 +10,7 @@ just for test!
 | [0004-median-of-two-sorted-arrays](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0014-longest-common-prefix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0045-jump-game-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0051-n-queens/) | Hard |
@@ -96,6 +97,7 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0010-regular-expression-matching](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0010-regular-expression-matching/) | Hard |
+| [0045-jump-game-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0115-distinct-subsequences](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0115-distinct-subsequences/) | Hard |
 | [0120-triangle](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0120-triangle/) | Medium |
@@ -364,6 +366,7 @@ just for test!
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
