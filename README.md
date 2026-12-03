@@ -14,6 +14,7 @@ just for test!
 | [0018-4sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0031-next-permutation/) | Medium |
+| [0035-search-insert-position](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0035-search-insert-position/) | Easy |
 | [0039-combination-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0041-first-missing-positive](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
@@ -303,6 +304,7 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0035-search-insert-position](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0035-search-insert-position/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0098-validate-binary-search-tree/) | Medium |
