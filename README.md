@@ -31,6 +31,7 @@ just for test!
 | [0217-contains-duplicate](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0322-coin-change](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0506-relative-ranks/) | Easy |
@@ -135,6 +136,7 @@ just for test!
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0506-relative-ranks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -205,6 +207,7 @@ just for test!
 | [0207-course-schedule](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0322-coin-change](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0322-coin-change/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0733-flood-fill](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -241,6 +244,7 @@ just for test!
 | [0059-spiral-matrix-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0200-number-of-islands](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0407-trapping-rain-water-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0733-flood-fill](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0733-flood-fill/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
