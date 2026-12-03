@@ -56,6 +56,7 @@ just for test!
 | [0217-contains-duplicate](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0355-design-twitter](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0355-design-twitter/) | Medium |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -67,6 +68,7 @@ just for test!
 | [0141-linked-list-cycle](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0206-reverse-linked-list](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
+| [0355-design-twitter](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0355-design-twitter/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Two Pointers
@@ -136,6 +138,7 @@ just for test!
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0355-design-twitter](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0355-design-twitter/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0506-relative-ranks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0743-network-delay-time/) | Medium |
@@ -288,6 +291,7 @@ just for test!
 | [0146-lru-cache](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0355-design-twitter](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0355-design-twitter/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
