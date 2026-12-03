@@ -297,6 +297,7 @@ just for test!
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0066-plus-one/) | Easy |
