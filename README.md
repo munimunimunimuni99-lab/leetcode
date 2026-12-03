@@ -12,6 +12,7 @@ just for test!
 | [0016-3sum-closest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0039-combination-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0046-permutations/) | Medium |
@@ -344,6 +345,7 @@ just for test!
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0051-n-queens/) | Hard |
 | [0077-combinations](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0077-combinations/) | Medium |
