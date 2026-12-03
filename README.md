@@ -58,6 +58,7 @@ just for test!
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0355-design-twitter/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -91,6 +92,7 @@ just for test!
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0551-student-attendance-record-i/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2288-apply-discount-to-prices/) | Medium |
 ## Dynamic Programming
@@ -134,6 +136,7 @@ just for test!
 | [0217-contains-duplicate](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0506-relative-ranks/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -142,6 +145,7 @@ just for test!
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0355-design-twitter/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0407-trapping-rain-water-ii/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -150,10 +154,12 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
