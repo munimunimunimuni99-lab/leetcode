@@ -174,6 +174,7 @@ just for test!
 | [0407-trapping-rain-water-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0506-relative-ranks/) | Easy |
+| [0703-kth-largest-element-in-a-stream](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0743-network-delay-time](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -204,6 +205,7 @@ just for test!
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0226-invert-binary-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0703-kth-largest-element-in-a-stream](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -231,6 +233,7 @@ just for test!
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0226-invert-binary-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0703-kth-largest-element-in-a-stream](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -298,6 +301,7 @@ just for test!
 | [0098-validate-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0703-kth-largest-element-in-a-stream](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -333,6 +337,7 @@ just for test!
 | [0225-implement-stack-using-queues](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0355-design-twitter](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0355-design-twitter/) | Medium |
+| [0703-kth-largest-element-in-a-stream](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -439,4 +444,8 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 <!---LeetCode Topics End-->
