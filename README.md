@@ -9,6 +9,7 @@ just for test!
 | [0001-two-sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0014-longest-common-prefix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
+| [0015-3sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
@@ -87,6 +88,7 @@ just for test!
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
@@ -150,6 +152,7 @@ just for test!
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0049-group-anagrams/) | Medium |
