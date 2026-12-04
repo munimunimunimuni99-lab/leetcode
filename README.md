@@ -77,6 +77,7 @@ just for test!
 | [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -126,6 +127,7 @@ just for test!
 | [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0551-student-attendance-record-i/) | Easy |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2288-apply-discount-to-prices/) | Medium |
 ## Dynamic Programming
