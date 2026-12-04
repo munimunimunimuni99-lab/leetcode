@@ -72,6 +72,7 @@ just for test!
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0355-design-twitter](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0355-design-twitter/) | Medium |
+| [0387-first-unique-character-in-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
@@ -120,6 +121,7 @@ just for test!
 | [0140-word-break-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0140-word-break-ii/) | Hard |
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0242-valid-anagram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0551-student-attendance-record-i/) | Easy |
@@ -199,6 +201,7 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0387-first-unique-character-in-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -363,6 +366,7 @@ just for test!
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
