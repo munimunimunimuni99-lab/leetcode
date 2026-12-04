@@ -346,6 +346,7 @@ just for test!
 | [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
