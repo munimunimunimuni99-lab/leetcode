@@ -331,6 +331,7 @@ just for test!
 | [0096-unique-binary-search-trees](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0231-power-of-two](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0231-power-of-two/) | Easy |
+| [0258-add-digits](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0342-power-of-four](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0342-power-of-four/) | Easy |
 | [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
@@ -411,6 +412,7 @@ just for test!
 | [0054-spiral-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0067-add-binary](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0067-add-binary/) | Medium |
+| [0258-add-digits](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0682-baseball-game/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -485,4 +487,8 @@ just for test!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0258-add-digits](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0258-add-digits/) | Easy |
 <!---LeetCode Topics End-->
