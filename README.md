@@ -114,6 +114,7 @@ just for test!
 | [0014-longest-common-prefix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0067-add-binary](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0115-distinct-subsequences](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0115-distinct-subsequences/) | Hard |
 | [0139-word-break](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0140-word-break-ii/) | Hard |
@@ -326,6 +327,7 @@ just for test!
 | [0012-integer-to-roman](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0224-basic-calculator](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0231-power-of-two](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0231-power-of-two/) | Easy |
@@ -336,6 +338,7 @@ just for test!
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0136-single-number/) | Easy |
 | [0231-power-of-two](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0231-power-of-two/) | Easy |
@@ -407,6 +410,7 @@ just for test!
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0067-add-binary](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0412-fizz-buzz](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0682-baseball-game/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
