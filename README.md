@@ -49,6 +49,7 @@ just for test!
 | [0733-flood-fill](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0733-flood-fill/) | Easy |
 | [0781-rabbits-in-forest](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
@@ -272,11 +273,13 @@ just for test!
 | [0232-implement-queue-using-stacks](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0682-baseball-game](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0682-baseball-game/) | Easy |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0496-next-greater-element-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
