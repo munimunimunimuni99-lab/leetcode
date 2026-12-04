@@ -54,6 +54,7 @@ just for test!
 | [1480-running-sum-of-1d-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2974-minimum-number-game](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -107,6 +108,7 @@ just for test!
 | [0088-merge-sorted-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -129,6 +131,7 @@ just for test!
 | [0451-sort-characters-by-frequency](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/0551-student-attendance-record-i/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/munimunimunimuni99-lab/leetcode/tree/main/2288-apply-discount-to-prices/) | Medium |
